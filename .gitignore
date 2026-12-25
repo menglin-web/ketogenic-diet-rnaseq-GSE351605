@@ -1,0 +1,7 @@
+data/
+*.txt
+!GSE351605_down_genes.txt
+aging_brain_*.csv
+day1_*.py
+day2_*.py
+__pycache__/
